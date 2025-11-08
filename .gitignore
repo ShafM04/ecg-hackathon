@@ -1,0 +1,12 @@
+# Ignore large data and model files
+*.pkl
+*.csv
+*.dat
+*.hea
+records100/
+records500/
+ptb-xl-data/
+
+# Ignore system files
+__pycache__/
+.ipynb_checkpoints/
